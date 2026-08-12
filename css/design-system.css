@@ -1,0 +1,201 @@
+/* ==========================================================================
+   ECE ENGINEERING SYSTEM DESIGN TOKENS
+   Target: Divyanshi Jaiswal Portfolio
+   Identity: Electronics & Communication Engineering / Embedded & VLSI
+   ========================================================================== */
+
+:root {
+  /* Color Palette - Semiconductor Lab & EDA Workspace */
+  --bg-dark: #070a0e;
+  --bg-surface-1: #0d1117;
+  --bg-surface-2: #141a23;
+  --bg-surface-3: #1c2430;
+  
+  --border-subtle: #1e2633;
+  --border-medium: #2a364a;
+  --border-bright: #3b4d68;
+
+  --text-main: #f0f4f8;
+  --text-muted: #8b9bb0;
+  --text-dim: #506175;
+
+  /* Electrical & Signal Colors */
+  --signal-cyan: #00e5ff;
+  --signal-cyan-glow: rgba(0, 229, 255, 0.15);
+  --signal-blue: #0088ff;
+  --signal-amber: #ffb703;
+  --signal-amber-glow: rgba(255, 183, 3, 0.15);
+  --signal-pass: #00e676;
+  --signal-fail: #ff5252;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace;
+
+  /* Spacing Scale */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-xxl: 64px;
+
+  /* Geometry Rules */
+  --radius-sharp: 2px;
+  --radius-card: 4px;
+  
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Reset & Base Setup */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+  background-color: var(--bg-dark);
+  background-image: 
+    linear-gradient(to right, rgba(30, 38, 51, 0.3) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 38, 51, 0.3) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Technical Grid Crosshair Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: 
+    radial-gradient(circle, rgba(0, 229, 255, 0.08) 1px, transparent 1px);
+  background-size: 128px 128px;
+  z-index: 1;
+}
+
+/* Monospace Utilities & Micro-Labels */
+.tech-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--signal-cyan);
+}
+
+.tech-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  background: rgba(0, 229, 255, 0.06);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  color: var(--signal-cyan);
+  border-radius: var(--radius-sharp);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tech-tag-amber {
+  background: rgba(255, 183, 3, 0.06);
+  border-color: rgba(255, 183, 3, 0.25);
+  color: var(--signal-amber);
+}
+
+.tech-tag-green {
+  background: rgba(0, 230, 118, 0.06);
+  border-color: rgba(0, 230, 118, 0.25);
+  color: var(--signal-pass);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+  color: var(--text-main);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  line-height: 1.25;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+/* Section Containers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.section-padding {
+  padding: var(--space-xxl) 0;
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+  z-index: 2;
+}
+
+/* Section Header Component */
+.section-header {
+  margin-bottom: var(--space-xl);
+}
+
+.section-header .tech-label {
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.section-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-header h2::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, var(--border-medium), transparent);
+}
+
+/* Focus & Accessiblity */
+:focus-visible {
+  outline: 2px solid var(--signal-cyan);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

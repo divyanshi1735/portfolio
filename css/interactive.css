@@ -1,0 +1,171 @@
+/* ==========================================================================
+   INTERACTIVE ENGINEERING DIAGRAMS & SIMULATOR STYLES
+   ========================================================================== */
+
+/* UART Packet Frame Interactive Simulator */
+.packet-sim-box {
+  background: #040608;
+  border: 1px solid var(--border-medium);
+  padding: var(--space-md);
+  border-radius: var(--radius-card);
+  margin-top: 16px;
+  font-family: var(--font-mono);
+}
+
+.packet-frame-display {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+  margin: 14px 0;
+}
+
+.packet-chunk {
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-subtle);
+  padding: 8px 12px;
+  border-radius: var(--radius-sharp);
+  min-width: 90px;
+  text-align: center;
+  transition: var(--transition-fast);
+  cursor: pointer;
+}
+
+.packet-chunk:hover,
+.packet-chunk.active {
+  border-color: var(--signal-cyan);
+  background: var(--bg-surface-3);
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.2);
+}
+
+.packet-chunk .chunk-title {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.packet-chunk .chunk-val {
+  font-size: 0.95rem;
+  color: var(--signal-cyan);
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.packet-chunk.crc .chunk-val {
+  color: var(--signal-amber);
+}
+
+.packet-chunk.ack .chunk-val {
+  color: var(--signal-pass);
+}
+
+.packet-inspector-panel {
+  background: var(--bg-surface-1);
+  border: 1px solid var(--border-subtle);
+  padding: 12px;
+  border-radius: var(--radius-sharp);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  min-height: 56px;
+}
+
+.packet-inspector-panel .title {
+  color: var(--signal-cyan);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* EDA Q-Flow Interactive Pipeline Inspector */
+.eda-pipeline-box {
+  background: #040609;
+  border: 1px solid var(--border-medium);
+  padding: var(--space-md);
+  border-radius: var(--radius-card);
+}
+
+.eda-stage-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.eda-step-btn {
+  background: var(--bg-surface-1);
+  border: 1px solid var(--border-subtle);
+  padding: 10px 8px;
+  border-radius: var(--radius-sharp);
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.eda-step-btn:hover,
+.eda-step-btn.active {
+  border-color: var(--signal-cyan);
+  color: var(--text-main);
+  background: var(--bg-surface-2);
+}
+
+.eda-step-btn.active {
+  border-color: var(--signal-cyan);
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.25);
+}
+
+.eda-step-btn .step-num {
+  font-size: 0.65rem;
+  color: var(--signal-cyan);
+  display: block;
+  margin-bottom: 2px;
+}
+
+.eda-detail-view {
+  background: var(--bg-surface-1);
+  border: 1px solid var(--border-subtle);
+  padding: 16px;
+  border-radius: var(--radius-sharp);
+}
+
+.eda-tool-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--signal-amber);
+  background: rgba(255, 183, 3, 0.08);
+  border: 1px solid rgba(255, 183, 3, 0.3);
+  padding: 2px 6px;
+  border-radius: var(--radius-sharp);
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+/* Oscilloscope Signal Pulse Graphic */
+.oscilloscope-canvas-wrapper {
+  background: #020304;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-sharp);
+  position: relative;
+  overflow: hidden;
+  height: 80px;
+}
+
+/* Code Snippet Formatting */
+pre.code-block {
+  background: #05070a;
+  border: 1px solid var(--border-subtle);
+  padding: 14px;
+  border-radius: var(--radius-sharp);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-main);
+  overflow-x: auto;
+  line-height: 1.5;
+}
+
+pre.code-block .kw { color: #ff79c6; }
+pre.code-block .fn { color: #50fa7b; }
+pre.code-block .num { color: #bd93f9; }
+pre.code-block .str { color: #f1fa8c; }
+pre.code-block .cmt { color: #6272a4; font-style: italic; }

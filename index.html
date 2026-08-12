@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divyanshi Jaiswal | Electronics & Communication Engineering Portfolio</title>
+  <meta name="description" content="Personal engineering portfolio of Divyanshi Jaiswal, ECE student at VIT Vellore specializing in Embedded Firmware (STM32 bare-metal), RISC-V RTL, VLSI/ASIC physical design, and AI Systems.">
+
+  <!-- Typography: Google Fonts (Inter & JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/interactive.css">
+</head>
+<body>
+
+  <!-- Top Laboratory Navigation Bar -->
+  <nav class="top-nav" aria-label="Main Engineering Navigation">
+    <div class="container">
+      <a href="#profile" class="nav-brand">
+        <span class="status-dot"></span>
+        <span>DIVYANSHI JAISWAL // ECE LAB</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#profile"><span class="num">01</span> PROFILE</a></li>
+        <li><a href="#systems"><span class="num">02</span> SYSTEMS</a></li>
+        <li><a href="#experience"><span class="num">03</span> EXPERIENCE</a></li>
+        <li><a href="#stack"><span class="num">04</span> STACK</a></li>
+        <li><a href="#patents"><span class="num">05</span> REGISTRY</a></li>
+        <li><a href="#education"><span class="num">06</span> EDUCATION</a></li>
+        <li><a href="#contact"><span class="num">07</span> CONTACT</a></li>
+      </ul>
+
+      <div class="system-status-indicator">
+        <span>BAUD: 115200</span>
+        <span>|</span>
+        <span style="color:var(--signal-pass);">SYS_OK</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section 01: HERO SECTION -->
+  <section id="profile" class="hero-section section-padding">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="tech-label">SYSTEM IDENTIFIER // 23BEC0141</div>
+          <h1 class="name-title">DIVYANSHI JAISWAL</h1>
+          <div class="hero-subtitle">
+            <span>ELECTRONICS & COMMUNICATION ENGINEERING</span>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+            <span class="tech-tag">EMBEDDED FIRMWARE</span>
+            <span class="tech-tag">DIGITAL DESIGN</span>
+            <span class="tech-tag">VLSI / ASIC</span>
+            <span class="tech-tag tech-tag-amber">INTELLIGENT SYSTEMS</span>
+          </div>
+          <p class="hero-statement">
+            Electronics & Communication Engineering student at <strong>Vellore Institute of Technology (VIT Vellore)</strong> focused on hardware-software interaction, bare-metal ARM Cortex-M microcontrollers, custom serial protocols, and backend ASIC physical design flows.
+          </p>
+          <div class="hero-actions">
+            <a href="#systems" class="btn-primary">
+              <span>EXPLORE SYSTEMS ARCHITECTURE</span>
+              <span>↓</span>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <span>SYSTEM DISPATCH</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Hero PCB Signal Canvas -->
+        <div class="hero-visual-card">
+          <div class="hero-visual-header">
+            <span>INTERACTIVE IC SURFACE // LIVE TRACE MATRIX</span>
+            <span id="systemClock" style="color:var(--signal-amber);">SYS_CLOCK: ACTIVE</span>
+          </div>
+          <canvas id="pcbCanvas"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 02: ENGINEERING PROFILE & DOMAIN MATRIX -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="tech-label">01 // DOMAIN MATRIX</span>
+        <h2>ENGINEERING COMPETENCY HIERARCHY</h2>
+      </div>
+
+      <div class="domain-matrix">
+        <div class="domain-card">
+          <div class="domain-num">DOMAIN / 01</div>
+          <h3>Embedded Firmware & Protocols</h3>
+          <p>Bare-metal C development on ARM Cortex-M4 (STM32F407), custom packet framing, CRC16 error recovery, Renode hardware emulation, and hardware timer/ISR orchestration.</p>
+        </div>
+
+        <div class="domain-card">
+          <div class="domain-num">DOMAIN / 02</div>
+          <h3>Digital Design & RISC-V RTL</h3>
+          <p>HDL synthesis and verification workflows, RISC-V architecture fundamentals, Verilog logic elaboration, and gate-level netlist translation.</p>
+        </div>
+
+        <div class="domain-card">
+          <div class="domain-num">DOMAIN / 03</div>
+          <h3>VLSI & ASIC Physical Design</h3>
+          <p>Backend EDA flow using Q-Flow toolchain: Yosys logic synthesis, Graywolf standard cell placement, Qrouter routing, Static Timing Analysis (STA), DRC/LVS verification, and GDSII export.</p>
+        </div>
+
+        <div class="domain-card">
+          <div class="domain-num">DOMAIN / 04</div>
+          <h3>Autonomous Robotic Control</h3>
+          <p>Sensor fusion algorithms (HC-SR04 ultrasonic & IR arrays), real-time Embedded C motor control, L298N dual H-bridge integration, and dynamic obstacle avoidance.</p>
+        </div>
+
+        <div class="domain-card">
+          <div class="domain-num">DOMAIN / 05</div>
+          <h3>Intelligent Systems & RAG</h3>
+          <p>High-performance clinical data pipelines, vector database indexing (ChromaDB), local LLM orchestration (Ollama + LangChain), and low-latency Flask API interfaces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 03: FLAGSHIP SYSTEMS CASE STUDIES -->
+  <section id="systems" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="tech-label">02 // CASE STUDIES</span>
+        <h2>HARDWARE & EMBEDDED SYSTEMS</h2>
+      </div>
+
+      <!-- Case Study 1: STM32 Bare-Metal UART Bootloader -->
+      <article class="case-study-card">
+        <header class="case-study-header">
+          <div class="case-study-meta">
+            <span class="tech-label">FLAGSHIP PROJECT // EMBEDDED SYSTEM</span>
+            <h3>STM32 Bare-Metal UART Bootloader</h3>
+            <div style="display:flex; gap:8px; margin-top:6px; flex-wrap:wrap;">
+              <span class="tech-tag">Embedded C</span>
+              <span class="tech-tag">STM32F407</span>
+              <span class="tech-tag">ARM Cortex-M4</span>
+              <span class="tech-tag">UART</span>
+              <span class="tech-tag">Renode</span>
+              <span class="tech-tag">Python</span>
+            </div>
+          </div>
+          <span class="tech-tag tech-tag-green">DEC 2025 – APR 2026</span>
+        </header>
+
+        <div class="case-study-body">
+          <div>
+            <h4 style="margin-bottom:10px; font-family:var(--font-mono); font-size:0.9rem; color:var(--signal-cyan);">SYSTEM OBJECTIVE & ARCHITECTURE</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:14px;">
+              Designed and implemented a 1.3 KB bare-metal UART bootloader for the STM32F407 (ARM Cortex-M4) microcontroller in Embedded C. Enables reliable in-field application firmware updates without an external debugger.
+            </p>
+
+            <div class="case-metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">1.3 KB</div>
+                <div class="metric-lbl">Bootloader Size</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val">128 B</div>
+                <div class="metric-lbl">Packet Framing</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val green">97%+</div>
+                <div class="metric-lbl">Transfer Efficiency</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val amber">115200</div>
+                <div class="metric-lbl">Baud Rate</div>
+              </div>
+            </div>
+
+            <!-- Signal Architecture Flow Diagram -->
+            <div class="diagram-box">
+              <div class="diagram-title">
+                <span>SIGNAL FLOW ARCHITECTURE</span>
+                <span>BAUD: 115200</span>
+              </div>
+              <div class="signal-flow-container">
+                <div class="flow-node">
+                  <span>HOST SYSTEM</span>
+                  <span style="color:var(--text-muted);">Python Flashing Tool</span>
+                </div>
+                <div class="flow-arrow">↓ UART TXD/RXD (128-Byte Packets) ↓</div>
+                <div class="flow-node">
+                  <span>STM32F407 ISR</span>
+                  <span style="color:var(--signal-amber);">Bare-Metal Bootloader (1.3 KB)</span>
+                </div>
+                <div class="flow-arrow">↓ Checksum Verified (ACK 0x79) ↓</div>
+                <div class="flow-node">
+                  <span>FLASH MEMORY</span>
+                  <span style="color:var(--signal-pass);">Application Sector (0x08008000)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive UART Packet Inspector Simulator -->
+          <div>
+            <h4 style="margin-bottom:10px; font-family:var(--font-mono); font-size:0.9rem; color:var(--signal-cyan);">INTERACTIVE PACKET FRAME INSPECTOR</h4>
+            <p style="color:var(--text-muted); font-size:0.85rem;">Click packet segments to inspect protocol field specifications:</p>
+
+            <div class="packet-sim-box">
+              <div class="packet-frame-display">
+                <div class="packet-chunk active" data-field="header">
+                  <div class="chunk-title">HEADER</div>
+                  <div class="chunk-val">0xAA55</div>
+                </div>
+                <div class="packet-chunk" data-field="len">
+                  <div class="chunk-title">LENGTH</div>
+                  <div class="chunk-val">0x80</div>
+                </div>
+                <div class="packet-chunk" data-field="addr">
+                  <div class="chunk-title">FLASH ADDR</div>
+                  <div class="chunk-val">0x0800...</div>
+                </div>
+                <div class="packet-chunk" data-field="payload">
+                  <div class="chunk-title">PAYLOAD</div>
+                  <div class="chunk-val">128 BYTES</div>
+                </div>
+                <div class="packet-chunk crc" data-field="crc">
+                  <div class="chunk-title">CRC16</div>
+                  <div class="chunk-val">0xE4A9</div>
+                </div>
+                <div class="packet-chunk ack" data-field="ack">
+                  <div class="chunk-title">SIGNAL</div>
+                  <div class="chunk-val">ACK 0x79</div>
+                </div>
+              </div>
+
+              <div id="packetInspector" class="packet-inspector-panel">
+                <div class="title">PROTOCOL HEADER [0xAA 0x55] &nbsp;|&nbsp; Value: <span style="color:#ffb703">0xAA 0x55</span></div>
+                <div>2-byte synchronization preamble. Used by the STM32 bootloader ISR to detect start of transmission frame at 115200 baud.</div>
+              </div>
+            </div>
+
+            <div style="margin-top:16px;">
+              <h4 style="margin-bottom:8px; font-family:var(--font-mono); font-size:0.85rem; color:var(--text-main);">VALIDATION & HARDWARE EMULATION</h4>
+              <p style="color:var(--text-muted); font-size:0.88rem; line-height:1.5;">
+                Validated firmware transfer protocols using custom Python CLI flashing scripts and automated <strong>Renode emulation workflows</strong>, verifying successful real-time application vector table jump and execution.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 2: LineNav Obstacle Avoidance Robot -->
+      <article class="case-study-card">
+        <header class="case-study-header">
+          <div class="case-study-meta">
+            <span class="tech-label">ROBOTICS & CONTROL SYSTEM</span>
+            <h3>LineNav Autonomous Obstacle Navigation System</h3>
+            <div style="display:flex; gap:8px; margin-top:6px; flex-wrap:wrap;">
+              <span class="tech-tag">Arduino UNO</span>
+              <span class="tech-tag">Embedded C</span>
+              <span class="tech-tag">HC-SR04 Ultrasonic</span>
+              <span class="tech-tag">IR Array</span>
+              <span class="tech-tag">L298N Motor Driver</span>
+              <span class="tech-tag">4× DC Motors</span>
+            </div>
+          </div>
+          <span class="tech-tag tech-tag-green">MAY 2024 – NOV 2024</span>
+        </header>
+
+        <div class="case-study-body">
+          <div>
+            <h4 style="margin-bottom:10px; font-family:var(--font-mono); font-size:0.9rem; color:var(--signal-cyan);">CONTROL LOGIC & SENSOR FUSION</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:14px;">
+              Engineered an autonomous line-following and obstacle-avoidance mobile robot prototype. Developed low-latency Embedded C state-machine algorithms for real-time sensor processing and dynamic motor velocity adjustment.
+            </p>
+            <ul style="color:var(--text-muted); font-size:0.88rem; list-style:none; display:flex; flex-direction:column; gap:8px;">
+              <li><strong style="color:var(--text-main);">Sensor Fusion:</strong> Integrated 2-channel IR line sensors with HC-SR04 ultrasonic rangefinding for concurrent track lock and collision prevention.</li>
+              <li><strong style="color:var(--text-main);">Actuator Control:</strong> Integrated L298N dual H-bridge motor driver with PWM speed modulation across 4 independent DC motors.</li>
+            </ul>
+          </div>
+
+          <!-- Hardware Architecture Diagram -->
+          <div class="diagram-box">
+            <div class="diagram-title">
+              <span>HARDWARE CONTROL SCHEMATIC</span>
+              <span>MCU: ATmega328P</span>
+            </div>
+            <div class="signal-flow-container">
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                <div class="flow-node" style="font-size:0.75rem;">IR ARRAY (A0/A1)</div>
+                <div class="flow-node" style="font-size:0.75rem;">HC-SR04 (TRIG/ECHO)</div>
+              </div>
+              <div class="flow-arrow">↓ SENSOR READINGS (ADC / TIMED PULSE) ↓</div>
+              <div class="flow-node" style="background:var(--bg-surface-3); border-color:var(--signal-cyan);">
+                <span>ARDUINO UNO (EMBEDDED C)</span>
+                <span style="color:var(--signal-cyan);">Navigation State Machine</span>
+              </div>
+              <div class="flow-arrow">↓ PWM SPEED & DIRECTION COMMANDS ↓</div>
+              <div class="flow-node">
+                <span>L298N DUAL H-BRIDGE</span>
+                <span style="color:var(--signal-amber);">Motor Driver Module</span>
+              </div>
+              <div class="flow-arrow">↓ H-BRIDGE OUTPUT SIGNALS ↓</div>
+              <div class="flow-node" style="border-color:var(--signal-pass);">
+                <span>4 × DC MOTORS</span>
+                <span style="color:var(--signal-pass);">Differential Steering Drive</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 3: SPI ASIC Physical Design (Q-Flow) -->
+      <article class="case-study-card">
+        <header class="case-study-header">
+          <div class="case-study-meta">
+            <span class="tech-label">VLSI & DIGITAL BACKEND CASE STUDY</span>
+            <h3>SPI Controller Physical Design Implementation (Q-Flow EDA)</h3>
+            <div style="display:flex; gap:8px; margin-top:6px; flex-wrap:wrap;">
+              <span class="tech-tag">Verilog RTL</span>
+              <span class="tech-tag">Q-Flow</span>
+              <span class="tech-tag">Yosys</span>
+              <span class="tech-tag">Graywolf P&R</span>
+              <span class="tech-tag">Qrouter</span>
+              <span class="tech-tag">Magic DRC</span>
+              <span class="tech-tag">Netgen LVS</span>
+              <span class="tech-tag">STA</span>
+            </div>
+          </div>
+          <span class="tech-tag tech-tag-amber">MAVEN SILICON REPORT</span>
+        </header>
+
+        <div class="case-study-body">
+          <div style="grid-column: 1 / -1;">
+            <h4 style="margin-bottom:8px; font-family:var(--font-mono); font-size:0.9rem; color:var(--signal-cyan);">RTL-TO-GDSII ASIC FLOW INSPECTOR</h4>
+            <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:14px;">
+              Executed complete digital ASIC backend flow for a Serial Peripheral Interface (SPI) controller using the open-source Q-Flow EDA toolchain and osu018 standard cell technology library. Click stages below to view tool operations:
+            </p>
+
+            <div class="eda-pipeline-box">
+              <div class="eda-stage-steps">
+                <div class="eda-step-btn active" data-step="1">
+                  <span class="step-num">STEP 01</span>
+                  <span>RTL Prep</span>
+                </div>
+                <div class="eda-step-btn" data-step="2">
+                  <span class="step-num">STEP 02</span>
+                  <span>Synthesis</span>
+                </div>
+                <div class="eda-step-btn" data-step="3">
+                  <span class="step-num">STEP 03</span>
+                  <span>Placement</span>
+                </div>
+                <div class="eda-step-btn" data-step="4">
+                  <span class="step-num">STEP 04</span>
+                  <span>Pre-Route STA</span>
+                </div>
+                <div class="eda-step-btn" data-step="5">
+                  <span class="step-num">STEP 05</span>
+                  <span>Routing</span>
+                </div>
+                <div class="eda-step-btn" data-step="6">
+                  <span class="step-num">STEP 06</span>
+                  <span>Post-Route STA</span>
+                </div>
+                <div class="eda-step-btn" data-step="7">
+                  <span class="step-num">STEP 07</span>
+                  <span>DRC / LVS</span>
+                </div>
+                <div class="eda-step-btn" data-step="8">
+                  <span class="step-num">STEP 08</span>
+                  <span>GDSII Export</span>
+                </div>
+              </div>
+
+              <div id="edaStageDetail" class="eda-detail-view">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                  <div style="font-family:var(--font-mono); font-size:0.95rem; font-weight:600; color:var(--text-main);">01 // VERILOG RTL & PREPARATION</div>
+                  <span class="eda-tool-badge">TOOL: Qflow / Shell Prep</span>
+                </div>
+                <p style="color:var(--text-muted); font-size:0.88rem; line-height:1.5; margin-bottom:12px;">
+                  Initial project setup and verification of top-level Verilog RTL source (`spi_top.v`). Configures technology library (`osu018` standard cells) and links design constraints.
+                </p>
+                <div style="font-family:var(--font-mono); font-size:0.75rem; color:var(--signal-cyan);">
+                  ➜ DELIVERABLE: <span style="color:var(--text-main);">Project Environment & RTL Parse Log</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section 04: AI SYSTEMS & RESEARCH ARCHITECTURE -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="tech-label">03 // RESEARCH SYSTEMS</span>
+        <h2>AI SYSTEMS & CLINICAL DATA PIPELINE</h2>
+      </div>
+
+      <article class="case-study-card">
+        <header class="case-study-header">
+          <div class="case-study-meta">
+            <span class="tech-label">RESEARCH INTERNSHIP // IIT KANPUR</span>
+            <h3>Clinical Healthcare RAG & Local LLM System</h3>
+            <div style="display:flex; gap:8px; margin-top:6px; flex-wrap:wrap;">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">ChromaDB</span>
+              <span class="tech-tag">RAG</span>
+              <span class="tech-tag">Ollama LLM</span>
+              <span class="tech-tag">LangChain</span>
+              <span class="tech-tag">Flask</span>
+            </div>
+          </div>
+          <span class="tech-tag tech-tag-amber">MAY 2025 – JUL 2025</span>
+        </header>
+
+        <div class="case-study-body">
+          <div>
+            <h4 style="margin-bottom:10px; font-family:var(--font-mono); font-size:0.9rem; color:var(--signal-cyan);">SYSTEM ARCHITECTURE & BENCHMARKS</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:14px;">
+              Engineered an AI-powered clinical retrieval assistant at <strong>IIT Kanpur</strong>. Built an end-to-end data pipeline processing unstructured medical records into dense vector embeddings for low-latency RAG retrieval.
+            </p>
+
+            <div class="case-metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">10,000+</div>
+                <div class="metric-lbl">Records Processed</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val green">80%+</div>
+                <div class="metric-lbl">Response Accuracy</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val amber">-25%</div>
+                <div class="metric-lbl">Latency Reduction</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val">100+</div>
+                <div class="metric-lbl">Real-time Interactions</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RAG Pipeline Flow Diagram -->
+          <div class="diagram-box">
+            <div class="diagram-title">
+              <span>RAG RETRIEVAL PIPELINE</span>
+              <span>HOST: IIT KANPUR</span>
+            </div>
+            <div class="signal-flow-container">
+              <div class="flow-node">
+                <span>10K+ MEDICAL RECORDS</span>
+                <span style="color:var(--text-muted);">Python & Pandas ETL</span>
+              </div>
+              <div class="flow-arrow">↓ EMBEDDINGS & VECTORIZATION ↓</div>
+              <div class="flow-node">
+                <span>CHROMADB VECTOR STORE</span>
+                <span style="color:var(--signal-cyan);">Low-Latency Index</span>
+              </div>
+              <div class="flow-arrow">↓ CONTEXT RETRIEVAL (LANGCHAIN) ↓</div>
+              <div class="flow-node">
+                <span>OLLAMA LOCAL LLM</span>
+                <span style="color:var(--signal-amber);">Inference Engine</span>
+              </div>
+              <div class="flow-arrow">↓ REST API DISPATCH ↓</div>
+              <div class="flow-node" style="border-color:var(--signal-pass);">
+                <span>FLASK INTERFACE</span>
+                <span style="color:var(--signal-pass);">Interactive Web / CLI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section 05: EXPERIENCE TIMELINE -->
+  <section id="experience" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="tech-label">04 // EXPERIENCE LOG</span>
+        <h2>ENGINEERING WORK EXPERIENCE</h2>
+      </div>
+
+      <div class="timeline-list">
+        <!-- Item 1: Maven Silicon -->
+        <div class="timeline-item">
+          <div class="timeline-date">MAY 2026 – JUL 2026</div>
+          <div class="timeline-role">RISC-V RTL Verification Virtual Intern</div>
+          <div class="timeline-org">Maven Silicon &nbsp;|&nbsp; Remote</div>
+          <ul class="timeline-bullets">
+            <li>Gained hands-on knowledge of the VLSI/ASIC design flow and RISC-V RTL verification methodologies.</li>
+            <li>Learned physical design concepts including floorplanning, power planning, placement, routing, and Static Timing Analysis (STA).</li>
+            <li>Explored RTL verification workflows and industry-standard Electronic Design Automation (EDA) tools.</li>
+            <li>Executed backend ASIC physical design implementation for SPI controller using Q-Flow open-source EDA software.</li>
+          </ul>
+        </div>
+
+        <!-- Item 2: IIT Kanpur -->
+        <div class="timeline-item">
+          <div class="timeline-date">MAY 2025 – JUL 2025</div>
+          <div class="timeline-role">AI Systems Research Intern</div>
+          <div class="timeline-org">Indian Institute of Technology (IIT) Kanpur &nbsp;|&nbsp; Kanpur, UP</div>
+          <ul class="timeline-bullets">
+            <li>Collaborated with domain experts and researchers to build an AI-powered healthcare assistant using RAG and LLMs, achieving 80%+ query response accuracy.</li>
+            <li>Engineered a scalable data pipeline vectorizing 10,000+ medical records with Python, Pandas, and ChromaDB for low-latency retrieval.</li>
+            <li>Integrated Ollama LLMs with LangChain and deployed Flask-based interfaces, reducing response latency by 25% and supporting 100+ real-time interactions.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 06: TECHNICAL STACK GRID -->
+  <section id="stack" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="tech-label">05 // TECHNICAL TOOLCHAIN</span>
+        <h2>ENGINEERING STACK BY DOMAIN</h2>
+      </div>
+
+      <div class="stack-grid">
+        <!-- Category 1: Embedded & Hardware -->
+        <div class="stack-category">
+          <h3>Embedded & Hardware</h3>
+          <div class="stack-list">
+            <span class="tech-tag">STM32F407</span>
+            <span class="tech-tag">ARM Cortex-M4</span>
+            <span class="tech-tag">Arduino UNO</span>
+            <span class="tech-tag">Bare-Metal C</span>
+            <span class="tech-tag">UART Protocol</span>
+            <span class="tech-tag">Renode</span>
+            <span class="tech-tag">L298N Driver</span>
+            <span class="tech-tag">HC-SR04 Ultrasonic</span>
+            <span class="tech-tag">IR Array</span>
+            <span class="tech-tag">Discrete Circuits</span>
+          </div>
+        </div>
+
+        <!-- Category 2: Digital / VLSI / ASIC -->
+        <div class="stack-category">
+          <h3>Digital Design & VLSI</h3>
+          <div class="stack-list">
+            <span class="tech-tag">Verilog RTL</span>
+            <span class="tech-tag">RISC-V</span>
+            <span class="tech-tag">Q-Flow EDA</span>
+            <span class="tech-tag">Yosys Synthesis</span>
+            <span class="tech-tag">ABC Logic Opt</span>
+            <span class="tech-tag">Graywolf P&R</span>
+            <span class="tech-tag">Qrouter</span>
+            <span class="tech-tag">Magic DRC</span>
+            <span class="tech-tag">Netgen LVS</span>
+            <span class="tech-tag">Vesta STA</span>
+          </div>
+        </div>
+
+        <!-- Category 3: AI Systems & Data -->
+        <div class="stack-category">
+          <h3>AI Systems & Data</h3>
+          <div class="stack-list">
+            <span class="tech-tag">RAG Architecture</span>
+            <span class="tech-tag">Ollama LLMs</span>
+            <span class="tech-tag">ChromaDB</span>
+            <span class="tech-tag">LangChain</span>
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Pandas</span>
+            <span class="tech-tag">NumPy</span>
+            <span class="tech-tag">Matplotlib</span>
+          </div>
+        </div>
+
+        <!-- Category 4: Languages & Tools -->
+        <div class="stack-category">
+          <h3>Languages & Tools</h3>
+          <div class="stack-list">
+            <span class="tech-tag">Embedded C</span>
+            <span class="tech-tag">C</span>
+            <span class="tech-tag">C++</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">SQL</span>
+            <span class="tech-tag">Git</span>
+            <span class="tech-tag">VS Code</span>
+            <span class="tech-tag">PyCharm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 07: INNOVATION & PATENT REGISTRY -->
+  <section id="patents" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="tech-label">06 // INNOVATION ARCHIVE</span>
+        <h2>PATENTS & HACKATHON ACHIEVEMENTS</h2>
+      </div>
+
+      <div class="patent-card">
+        <span class="tech-tag tech-tag-amber patent-badge">PATENT PUBLISHED</span>
+        <div class="tech-label" style="color:var(--signal-amber); margin-bottom:4px;">INDIAN PATENT // CO-INVENTOR</div>
+        <h3 style="font-size:1.15rem; margin-bottom:8px;">ML-Based Air Quality Monitoring & Health Advisory System</h3>
+        <p style="font-family:var(--font-mono); font-size:0.8rem; color:var(--text-muted); margin-bottom:6px;">
+          Patent Application No.: <span style="color:var(--signal-cyan);">IN202641027857 A1</span> &nbsp;|&nbsp; Year: 2026
+        </p>
+        <p style="color:var(--text-muted); font-size:0.88rem;">
+          Co-invented an integrated hardware-software solution combining sensor telemetry with machine learning for localized air quality forecasting and automated health advisory generation.
+        </p>
+      </div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-md);">
+        <div class="metric-box" style="padding:16px;">
+          <div class="tech-label" style="margin-bottom:4px;">NATIONAL HACKATHON</div>
+          <div style="font-size:1.1rem; font-weight:600;">National Semifinalist</div>
+          <div style="font-family:var(--font-mono); font-size:0.82rem; color:var(--signal-cyan); margin-top:2px;">ET AI Hackathon 2026</div>
+        </div>
+
+        <div class="metric-box" style="padding:16px;">
+          <div class="tech-label" style="margin-bottom:4px;">NATIONAL HACKATHON</div>
+          <div style="font-size:1.1rem; font-weight:600;">National Finalist</div>
+          <div style="font-family:var(--font-mono); font-size:0.82rem; color:var(--signal-cyan); margin-top:2px;">Serve Smart Hackathon — IIT-BHU</div>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-top:var(--space-md); flex-wrap:wrap;">
+        <span class="tech-tag">Cisco Python Essential 1</span>
+        <span class="tech-tag">HP LIFE Data Science & Analytics</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 08: EDUCATION RECORD -->
+  <section id="education" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="tech-label">07 // ACADEMIC RECORD</span>
+        <h2>EDUCATION & DEGREE PROGRAM</h2>
+      </div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-lg);">
+        <div class="domain-card" style="border-color:var(--border-medium);">
+          <div class="tech-label">BACHELOR OF TECHNOLOGY</div>
+          <h3 style="font-size:1.2rem; margin:6px 0;">Electronics and Communication Engineering</h3>
+          <div style="font-family:var(--font-mono); font-size:0.85rem; color:var(--signal-cyan); margin-bottom:8px;">
+            Vellore Institute of Technology (VIT), Vellore
+          </div>
+          <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--signal-amber);">
+            DURATION: AUG 2023 – JUL 2027
+          </div>
+        </div>
+
+        <div class="domain-card">
+          <div class="tech-label">SENIOR SECONDARY & HIGH SCHOOL</div>
+          <h3 style="font-size:1.2rem; margin:6px 0;">Secondary and Senior Secondary Education</h3>
+          <div style="font-family:var(--font-mono); font-size:0.85rem; color:var(--signal-cyan); margin-bottom:8px;">
+            Sir Padampat Singhania Education Centre, Kanpur
+          </div>
+          <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--text-muted);">
+            DURATION: APR 2020 – MAR 2023
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 09: CONTACT TERMINAL & FOOTER -->
+  <footer id="contact" class="footer-terminal">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:var(--space-lg);">
+        <span class="tech-label">08 // SYSTEM DISPATCH</span>
+        <h2>CONNECT & RECRUITER CONTACT</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.6; margin-bottom:20px;">
+            Interested in discussing embedded firmware engineering, RISC-V digital design, VLSI internships, or hardware systems research? Send a direct dispatch.
+          </p>
+
+          <div style="display:flex; flex-direction:column; gap:12px; font-family:var(--font-mono); font-size:0.88rem;">
+            <div>
+              <span style="color:var(--text-muted);">ELECTRONIC MAIL:</span><br>
+              <a href="mailto:divyanshi1735@gmail.com" style="color:var(--signal-cyan); text-decoration:none; font-size:1.05rem; font-weight:600;">divyanshi1735@gmail.com</a>
+              <button id="copyEmailBtn" class="btn-secondary" style="padding:4px 8px; font-size:0.72rem; margin-left:10px;">COPY</button>
+              <span id="copyNotice" style="display:none; color:var(--signal-pass); font-size:0.75rem; margin-left:8px;"></span>
+            </div>
+
+            <div style="margin-top:8px;">
+              <span style="color:var(--text-muted);">PROFESSIONAL NETWORKS:</span><br>
+              <div style="display:flex; gap:16px; margin-top:6px;">
+                <a href="https://www.linkedin.com/in/divyanshi-jaiswal-bbb47928a/" target="_blank" rel="noopener noreferrer" style="color:var(--text-main); text-decoration:none;" class="btn-secondary">
+                  <span>LinkedIn</span> ↗
+                </a>
+                <a href="https://github.com/divyanshi1735" target="_blank" rel="noopener noreferrer" style="color:var(--text-main); text-decoration:none;" class="btn-secondary">
+                  <span>GitHub</span> ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-title">
+            <span>RECRUITER QUICK SPECIFICATION</span>
+            <span>STATUS: AVAILABLE FOR INTERNSHIPS</span>
+          </div>
+          <pre class="code-block"><span class="kw">struct</span> <span class="fn">EngineerProfile</span> {
+  <span class="kw">const char</span>* name       = <span class="str">"Divyanshi Jaiswal"</span>;
+  <span class="kw">const char</span>* degree     = <span class="str">"B.Tech ECE (VIT Vellore)"</span>;
+  <span class="kw">const char</span>* core_focus = <span class="str">"Embedded Firmware & VLSI/ASIC"</span>;
+  <span class="kw">uint16_t</span>    grad_year  = <span class="num">2027</span>;
+  <span class="kw">bool</span>        open_roles = <span class="kw">true</span>; <span class="cmt">// Embedded, RTL, ASIC, HW</span>
+};</pre>
+        </div>
+      </div>
+
+      <div style="border-top:1px solid var(--border-subtle); padding-top:20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; font-family:var(--font-mono); font-size:0.75rem; color:var(--text-muted);">
+        <div>© 2026 DIVYANSHI JAISWAL &nbsp;|&nbsp; ECE LABORATORY SYSTEM</div>
+        <div>LATENCY: 0.12ms &nbsp;|&nbsp; SIGNAL: HIGH</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/pcb-canvas.js"></script>
+  <script src="js/uart-visualizer.js"></script>
+  <script src="js/eda-pipeline.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
